@@ -4,10 +4,6 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>GetConversationsSuccessResponse.json</key>
-		<data>
-		w7mlmsYPT8+Kbrc0t1JVA8peEto=
-		</data>
 		<key>Headers/ZendeskSDKConversationKit-Swift.h</key>
 		<data>
 		UZ2av2cHRsyKUNb55qa/42l6q5E=
@@ -18,47 +14,55 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		n6rPCR80l/a/1ALcMhVFRSvRjSE=
+		FOF0YpAOEwOCYBtz0L8cJVXT9cQ=
 		</data>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		d/5qn6tNHXNfCxVnWeAaHu0OtkI=
+		5e89M7otERjCBmgqrnPPndv9fVU=
+		</data>
+		<key>Modules/ZendeskSDKConversationKit.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
+		<data>
+		/x0up+YPk1QyfyeAbl0mcPMjre4=
 		</data>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		mioU1ZX7ubNMLChWVJXWXGWz5Do=
+		/x0up+YPk1QyfyeAbl0mcPMjre4=
 		</data>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		GQEA5Alfl3BsD5CcKoQc7DUyehg=
+		4nt0xArtls7vQasWykJMUvrj7xU=
 		</data>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		mioU1ZX7ubNMLChWVJXWXGWz5Do=
+		/x0up+YPk1QyfyeAbl0mcPMjre4=
 		</data>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		VpNAn4Di0MB236/rfhYSoSADeU4=
+		mVCbhU3+b+gr5la1qNS5UvAeios=
 		</data>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		d/5qn6tNHXNfCxVnWeAaHu0OtkI=
+		5e89M7otERjCBmgqrnPPndv9fVU=
+		</data>
+		<key>Modules/ZendeskSDKConversationKit.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
+		<data>
+		BIburFAGB7JeVez/3KbJoAWZvbY=
 		</data>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		yKL0hEHnvIvXp8Vpb6zoJzLz2Rs=
+		BIburFAGB7JeVez/3KbJoAWZvbY=
 		</data>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		2bu/FzX41znYBgzN1Bqnh5bs340=
+		sxEz0lyRNjhJ6DJVhzJLcDBRhGo=
 		</data>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		yKL0hEHnvIvXp8Vpb6zoJzLz2Rs=
+		BIburFAGB7JeVez/3KbJoAWZvbY=
 		</data>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		C0Dz9CHtbH8FSrf2YVLFLLyCFNo=
+		E9//T2hwxoZwxmvVCb+3/pKahrw=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -71,13 +75,6 @@
 	</dict>
 	<key>files2</key>
 	<dict>
-		<key>GetConversationsSuccessResponse.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			qoVtuMCeOiFS+DlF4CSfwIFFe4R5aU/IdwYw3oiqkXU=
-			</data>
-		</dict>
 		<key>Headers/ZendeskSDKConversationKit-Swift.h</key>
 		<dict>
 			<key>hash2</key>
@@ -96,70 +93,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XfKmI2HOCfBXKQgVTmLiWyvr+PTzxioaqAoqALN3J18=
+			W6dWl5hArCXQMSEOm4ex4sKG9OWaTfuEe0xfT9JxavY=
+			</data>
+		</dict>
+		<key>Modules/ZendeskSDKConversationKit.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			9kJP/BRI6sjOOKaEZ6EkHmcohOPXGk0HzzLXwNr/AF8=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			l9QnZriBnNrbKcSLEFsf3HZp8pfmpJpASCmwFrEqAcI=
+			9kJP/BRI6sjOOKaEZ6EkHmcohOPXGk0HzzLXwNr/AF8=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pOTf8fb3GOX95Uy9jvq4tgNqRW92zDU9x40q20iz2+s=
+			4zV39hed8+nnmLyj77C0YW0DoQ+dtyUFx1k9swUFZqU=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			l9QnZriBnNrbKcSLEFsf3HZp8pfmpJpASCmwFrEqAcI=
+			9kJP/BRI6sjOOKaEZ6EkHmcohOPXGk0HzzLXwNr/AF8=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			j9I++hAjFSvto0V/OpqGNxm6taG37OVbv6bSSLgnuOA=
+			nWI0Mb46Kd6bn6vOeekJ5WCBMHcCz7lsDDeGOI18270=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XfKmI2HOCfBXKQgVTmLiWyvr+PTzxioaqAoqALN3J18=
+			W6dWl5hArCXQMSEOm4ex4sKG9OWaTfuEe0xfT9JxavY=
+			</data>
+		</dict>
+		<key>Modules/ZendeskSDKConversationKit.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			jza81hU6bGkKH0+c4/rH0kpvpmRgyziTG6Obs4AOaj8=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rcy6O4rvpsIUY5QPaTmkeJnAEGgp326ilkOzOFHgJ8I=
+			jza81hU6bGkKH0+c4/rH0kpvpmRgyziTG6Obs4AOaj8=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			P9qgNloGqHB6NQQbABJGAU0sGkK5CkdMBv9x338HX2s=
+			7Vmo49F24dZRXzp+7zNhnuLKnygJx4pTedbG5xDRSXY=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rcy6O4rvpsIUY5QPaTmkeJnAEGgp326ilkOzOFHgJ8I=
+			jza81hU6bGkKH0+c4/rH0kpvpmRgyziTG6Obs4AOaj8=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKConversationKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			J4T4sbSFqtTGJrnF6+fPTWOLnCNTfFnk3+J84raUOSY=
+			J55LYZ+BCJAjfh9+EdBB0FeidiLUgNco6psa77Pctvg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
